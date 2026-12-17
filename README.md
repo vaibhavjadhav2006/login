@@ -1,28 +1,18 @@
 
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Student Form</title>
-</head>
-<body>
+# Student Details Form
 
-    <h2>Student Details</h2>
+## About Project
+This is a simple Student Details Form created using HTML.
 
-    <form>
-        Name:
-        <input type="text" placeholder="Enter Name">
-        <br><br>
+## Features
+- Enter Student Name
+- Enter Email
+- Enter Class
+- Submit Button
 
-        Email:
-        <input type="email" placeholder="Enter Email">
-        <br><br>
+## Technology Used
+- HTML
 
-        Class:
-        <input type="text" placeholder="Enter Class">
-        <br><br>
+## Created By
+Vaibhav Jadhav
 
-        <button type="submit">Submit</button>
-    </form>
-
-</body>
-</html>
